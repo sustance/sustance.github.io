@@ -161,12 +161,12 @@ p { margin: 0.25rem 0; }
 /* ────────────────────────────────────────────────────────────
    4. LINKS
    ──────────────────────────────────────────────────────────── */
-a {
+/*a {
   text-decoration: none;
   color: var(--col10-2);
   font-weight: 600;
   margin: 0 5px;
-}
+}*/
 
 u {
   text-decoration-color: red; /* Changes only the underline color */
