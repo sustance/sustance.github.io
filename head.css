@@ -131,7 +131,7 @@ h2, h3 {
   -webkit-text-stroke: 1px;
 }
 
-/* h2 used as a nav bar (bookmarks page) — overrides display style above */
+/* h2 used as a nav bar (bookmarks page) — overrides display style above 
 h2:has(> a) {
   display: flex;
   align-items: center;
@@ -143,7 +143,7 @@ h2:has(> a) {
   padding-bottom: 0.5rem;
   border-bottom: 0.5px solid #e8e8e8;
   margin: 0 0 0.75rem;
-}
+}*/
 
 p { margin: 0.25rem 0; }
 
