@@ -124,12 +124,12 @@ body {
    3. TYPOGRAPHY
    ──────────────────────────────────────────────────────────── */
 
-/* h2/h3 outlined display style — used for section banners */
+/* h2/h3 outlined display style — used for section banners
 h2, h3 {
   font: 900 1.6rem Arial, sans-serif;
   -webkit-text-fill-color: transparent;
   -webkit-text-stroke: 1px;
-}
+}*/
 
 
 p { margin: 0.25rem 0; }
