@@ -136,7 +136,7 @@ p { margin: 0.25rem 0; }
 
 .sml          { font-size: x-small; }
 .arttext      { line-height: 1; }
-.braillebanner { font-size: 10pt; line-height: 10pt; font-weight: 900; }
+.braillebanner { font-size: 6pt; line-height: 6pt; font-weight: 900; }
 
 /* OS label colours */
 .Linux { color: black;  font-size: large; font-weight: 900; }
