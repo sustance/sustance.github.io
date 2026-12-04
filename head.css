@@ -131,19 +131,6 @@ h2, h3 {
   -webkit-text-stroke: 1px;
 }
 
-/* h2 used as a nav bar (bookmarks page) — overrides display style above 
-h2:has(> a) {
-  display: flex;
-  align-items: center;
-  gap: 4px;
-  flex-wrap: wrap;
-  font: 500 inherit "Noto Sans", sans-serif;
-  -webkit-text-fill-color: unset;
-  -webkit-text-stroke: unset;
-  padding-bottom: 0.5rem;
-  border-bottom: 0.5px solid #e8e8e8;
-  margin: 0 0 0.75rem;
-}*/
 
 p { margin: 0.25rem 0; }
 
@@ -161,40 +148,15 @@ p { margin: 0.25rem 0; }
 /* ────────────────────────────────────────────────────────────
    4. LINKS
    ──────────────────────────────────────────────────────────── */
-/*a {
-  text-decoration: none;
-  color: var(--col10-2);
-  font-weight: 600;
-  margin: 0 5px;
-}*/
-
 u {
   text-decoration-color: red; /* Changes only the underline color */
 }
 
 
-/* Nav links inside h2 */
-h2 a {
-  display: inline-flex;
-  align-items: center;
-  gap: 3px;
-  font-size: 12px;
-  font-weight: 500;
-  color: #555;
-  padding: 3px 8px;
-  border-radius: 6px;
-  border: 0.5px solid #e0e0e0;
-  background: #fff;
-  white-space: nowrap;
-  margin: 0;
-}
-h2 a:hover { background: #f5f5f5; color: #111; }
+
 
 /* Accent colour for special link text */
 .pr { color: var(--col10-5); }
-
-/* Highlight links by href substring — add more as needed */
-/* a[href*="svrsrch"] { color: red; } */
 
 
 /* ────────────────────────────────────────────────────────────
@@ -206,30 +168,6 @@ div {
   margin: 1px;
 }
 
-/* Organic card — even children */
-/*
-.box {
-  --index: 1;
-  overflow-x: auto;
-  background: linear-gradient(to bottom right, var(--colo2-7), var(--colo2-8));
-  border-radius: 125px 99px 333px 22px / 88px 300px 99px 55px;
-}
-/* Organic card — odd children get mirrored gradient + tighter radius */
-/*
-.box:nth-child(odd) {
-  background: linear-gradient(to bottom right, var(--colo2-8), var(--colo2-7));
-  border-radius: 55px 15px 25px 15px / 15px 55px 15px 55px;
-}
-*/
-/* Organic border card */
-/*.bsd {
-  border-radius: 255px 15px 255px 15px / 333px 22px 99px 255px;
-  background-image: var(--colo2-27);
-}
-.bsd:nth-child(odd) {
-  background-image: var(--colo2-28);
-}
-*/
 
 /* SVG display container */
 .svg-container {
@@ -244,11 +182,6 @@ div {
   align-items: center;
   min-height: 400px;
 }
-
-/* Index icon size */
-.idx i { font-size: x-large; }
-.col   { color: #00b0b2; }
-.selec { line-height: 0; }
 
 
 /* ────────────────────────────────────────────────────────────
@@ -296,19 +229,6 @@ div {
 }
 .tablew3m a:hover { background: #f5f5f5; }
 
-/* General framed table (min-width enforces side-scroll before collapse) */
-.tableframe {
-  min-width: 780px;
-  border-collapse: collapse;
-  border: 1px solid black;
-}
-
-/* Default td — used outside .tablew3m */
-td {
-  font-size: large;
-  padding: 8px;
-  text-align: left;
-}
 
 /* Results table (server listing) */
 #results-table {
@@ -329,41 +249,6 @@ td {
 }
 #results-table tr:hover         { background: #f8f9fa; }
 #results-table td:first-child   { font-weight: bold; color: #007bff; }
-
-
-/* ────────────────────────────────────────────────────────────
-   7. TOOLTIP  (pure CSS, no JS)
-   Usage: <span class="tooltip" data-tooltip="Your text">…</span>
-   ──────────────────────────────────────────────────────────── */
-.tooltip {
-  position: relative;
-  display: inline-block;
-  cursor: pointer;
-}
-.tooltip::after {
-  content: attr(data-tooltip);
-  position: absolute;
-  bottom: 125%;
-  left: 50%;
-  transform: translateX(-50%);
-  background: #333;
-  color: #fff;
-  padding: 8px 12px;
-  border-radius: 6px;
-  font-size: 13px;
-  line-height: 1.4;
-  white-space: normal;
-  width: 140px;
-  text-align: center;
-  opacity: 0;
-  visibility: hidden;
-  transition: opacity .25s, visibility .25s;
-  z-index: 1000;
-  box-shadow: 0 4px 12px rgba(0,0,0,.15);
-  pointer-events: none;
-}
-.tooltip:hover::after { opacity: 1; visibility: visible; }
-
 
 /* ────────────────────────────────────────────────────────────
    8. SHOW / HIDE TARGETS
